@@ -1,3 +1,4 @@
+import { industryEditions } from "./industryEditions";
 import crypto from "node:crypto";
 import { ensureCoreSchema, getSql } from "@/lib/database";
 import { productPath, products, type Product } from "@/lib/products";
@@ -318,13 +319,16 @@ export async function getPublishedNews({ limit = 12, page = 1, category = "", ta
   const params: unknown[] = [siteId];
   if (category) { params.push(category); where.push(`category = $${params.length}`); }
   if (tag) { params.push(tag); where.push(`tags ? $${params.length}`); }
-  params.push(safeLimit, (safePage - 1) * safeLimit);
+  const pinned = industryEditions.filter(a => a.siteId === siteId && (!category || a.category === category) && (!tag || a.tags.includes(tag)));
+  const start = (safePage - 1) * safeLimit;
+  const front = pinned.slice(start, start + safeLimit);
+  params.push(safeLimit - front.length, Math.max(0, start - pinned.length));
   const articles = await selectArticles(
     `WHERE ${where.join(" AND ")}`,
     params,
     `LIMIT $${params.length - 1} OFFSET $${params.length}`,
   );
-  return articles;
+  return [...front, ...articles];
 }
 
 export async function getNewsCategories() {
@@ -335,10 +339,14 @@ export async function getNewsCategories() {
     "SELECT category, CAST(COUNT(*) AS INTEGER) AS article_count FROM news_articles WHERE status = 'published' AND indexable = TRUE AND site_id = $1 GROUP BY category ORDER BY COUNT(*) DESC, category ASC",
     [getNewsSite().siteId],
   ) as Array<{ category: string; article_count: number }>;
-  return rows.map((row) => ({ category: row.category, count: Number(row.article_count) || 0 }));
+  const counts = new Map(rows.map(row => [row.category, Number(row.article_count) || 0] as const));
+  for (const item of industryEditions) counts.set(item.category, (counts.get(item.category) || 0) + 1);
+  return Array.from(counts, ([category, count]) => ({category, count}));
 }
 
 export async function getNewsArticle(slug: string) {
+  const edition = industryEditions.find(a => a.slug === slug);
+  if (edition) return edition;
   const articles = await selectArticles("WHERE slug = $1 AND status = 'published' AND site_id = $2", [slug, getNewsSite().siteId], "LIMIT 1");
   return articles[0] || null;
 }

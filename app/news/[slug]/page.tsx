@@ -48,7 +48,8 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
   return (
     <EditorialArticle section="news" article={article} related={related} creditUrl={article.coverImagePageUrl}>
       {article.keyTakeaways.length > 0 && <aside className="cm-takeaways"><h2>Key takeaways</h2><ul>{article.keyTakeaways.map((item, index) => <li key={index}>{item}</li>)}</ul></aside>}
-      {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+      {paragraphs.map((paragraph, index) => article.slug === "mot-lighting-data-headlamp-fitment" && paragraph.startsWith("## ") ? <h2 key={index}>{paragraph.slice(3)}</h2> : <p key={index}>{paragraph}</p>)}
+      {article.slug === "mot-lighting-data-headlamp-fitment" && <a className="cm-text-link" href="/product/audi-a3-audi-a3-led-drl-facelift-conversion-headlight-assembly-2013-2016-7a4cb2">View the 2013–2016 Audi A3 headlamp assembly</a>}
       <section className="cm-article-source">
         <h2>Sources &amp; editorial notes</h2>
         {article.canonicalSourceUrl ? (
