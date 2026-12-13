@@ -8,6 +8,6 @@ const policy = { revalidate: 7200, tags: [PUBLIC_EDITORIAL_TAG] };
 
 export const readPublicNewsArticle = cache(unstable_cache(getNewsArticle, ["published-news-article"], policy));
 export const readPublicBlogArticle = cache(unstable_cache(getPublishedBlogArticle, ["published-blog-article"], policy));
-export const readPublicNewsCategories = unstable_cache(getNewsCategories, ["published-news-topics", "dec-2026"], policy);
-export const readPublicNewsPage = unstable_cache(getPublishedNews, ["published-news-page", "dec-2026"], policy);
+export const readPublicNewsCategories = unstable_cache(getNewsCategories, ["published-news-topics", "2026-12-13"], policy);
+export const readPublicNewsPage = unstable_cache(getPublishedNews, ["published-news-page", "2026-12-13"], policy);
 export const readPublicBlogPage = unstable_cache(getPublishedBlogPosts, ["published-blog-page"], policy);
