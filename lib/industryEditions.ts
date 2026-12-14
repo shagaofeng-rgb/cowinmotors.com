@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a4-headlamp-box-contents-repair",
+    "title": "What comes with an Audi A4 replacement headlamp?",
+    "excerpt": "Check which modules and covers ship with a headlamp before booking a repair. The final missing part can set the handover date for the whole vehicle.",
+    "seoTitle": "What comes with an Audi A4 replacement headlamp?",
+    "seoDescription": "Check which modules and covers ship with a headlamp before booking a repair. The final missing part can set the handover date for the whole vehicle.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-14T15:46:51+08:00",
+    "updatedAt": "2026-12-14T15:46:51+08:00",
+    "id": "0ecde547-9728-5c65-a85a-ed1d017c1d43",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Repair parts"
+    ],
+    "coverImageUrl": "/editorial/audi-a4-headlamp-box-contents-repair.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a4-headlamp-box-contents-repair.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a4-headlamp-box-contents-repair.webp",
+    "coverImageAlt": "Rear of a headlamp assembly in a fitted carton with a separate electronic module on the bench",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a4-headlamp-box-contents-repair",
+    "primaryKeyword": "Audi A4 headlamp assembly contents",
+    "secondaryKeywords": [
+      "headlight modules",
+      "repair lead time"
+    ],
+    "geoSummary": "Check which modules and covers ship with a headlamp before booking a repair. The final missing part can set the handover date for the whole vehicle.",
+    "keyTakeaways": [
+      "Confirm which modules are supplied with the lamp.",
+      "Compare the arrival date of the last required item."
+    ],
+    "sourceTitle": "Parts shortages, delays and costs triggering higher insurance premiums",
+    "sourceAuthor": "",
+    "sourcePublisher": "The Irish Times",
+    "sourceUrl": "https://www.irishtimes.com/motors/2026/12/09/parts-shortages-delays-and-costs-triggering-higher-insurance-premiums/",
+    "canonicalSourceUrl": "https://www.irishtimes.com/motors/2026/12/09/parts-shortages-delays-and-costs-triggering-higher-insurance-premiums/",
+    "sourcePublishedAt": "2026-12-09T12:00:00Z",
+    "sourceFetchedAt": "2026-12-14T15:46:51+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "The Irish Times examined the effect of parts shortages, delays and rising costs on insurance premiums. For a body shop, one way to see how a delay develops is to follow a single replacement lamp from the quotation to the repair bay.\n\n## What does a complete assembly include?\n\nA photograph of the front lens tells the estimator very little about the back of the unit. Ask for a rear view of the quoted version and an itemised list of modules, covers and brackets. Give each item one of three labels — supplied, ordered separately or subject to inspection for reuse.\n\nSuppose a lamp can arrive on Tuesday and a required module can arrive only on Friday. Tuesday is a valid delivery promise for the carton. Friday is the earliest date the workshop could have both items, before allowing time for the remaining work.\n\n## Compare the order against the damaged vehicle\n\nFor our 2020–2024 Audi A4 LED headlamp with sequential indicator and daytime running lights, start with the original part reference, side and market specification. Verify the connector and lighting configuration with the supplier. The year range alone cannot establish compatibility with every A4 in that period.\n\nWe would ask the repairer to confirm the condition of any item marked for reuse before comparing the two totals. Price the remaining parts, freight and expected workshop work on the same basis. A lower lamp price can quickly disappear in a second shipment."
+  },
+  {
     "slug": "audi-a4-headlight-stock-demand",
     "title": "Which Audi A4 headlights belong on the shelf? Start with lost orders",
     "excerpt": "An aftermarket buyer needs a count of confirmed requests that went unfilled. A new-car registration report cannot identify the lamp variants a workshop needs.",
