@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "automotive-lighting-sample-approval",
+    "title": "How to review a headlamp sample in a mixed lighting order",
+    "excerpt": "Give each lamp family its own sample number and evidence file. A video of a rear indicator cannot answer a buyer’s question about a headlamp function.",
+    "seoTitle": "How to review a headlamp sample in a mixed lighting order",
+    "seoDescription": "Give each lamp family its own sample number and evidence file. A video of a rear indicator cannot answer a buyer’s question about a headlamp function.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-15T09:12:30+08:00",
+    "updatedAt": "2026-12-15T09:12:30+08:00",
+    "id": "14153cf7-565b-501c-8e63-e2db42c36554",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Sample approval"
+    ],
+    "coverImageUrl": "/editorial/automotive-lighting-sample-approval.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/automotive-lighting-sample-approval.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/automotive-lighting-sample-approval.webp",
+    "coverImageAlt": "A front headlamp and a red rear combination lamp on an automotive lighting inspection bench",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/automotive-lighting-sample-approval",
+    "primaryKeyword": "Audi A3 headlight sample approval",
+    "secondaryKeywords": [
+      "rear lamps",
+      "lighting supplier"
+    ],
+    "geoSummary": "Give each lamp family its own sample number and evidence file. A video of a rear indicator cannot answer a buyer’s question about a headlamp function.",
+    "keyTakeaways": [
+      "Request a separate sample record for each lamp family.",
+      "Identify each function shown in a supplier demonstration."
+    ],
+    "sourceTitle": "FORVIA HELLA and Chenzhi Group establish joint venture for automotive lighting in China",
+    "sourceAuthor": "",
+    "sourcePublisher": "FORVIA HELLA",
+    "sourceUrl": "https://www.hella.com/en/Newsroom/Press-Releases/2026-12-14-FORVIA-HELLA-and-Chenzhi-Group-establish-joint-venture-for-automotive-lighting-in-China-10048/",
+    "canonicalSourceUrl": "https://www.hella.com/en/Newsroom/Press-Releases/2026-12-14-FORVIA-HELLA-and-Chenzhi-Group-establish-joint-venture-for-automotive-lighting-in-China-10048/",
+    "sourcePublishedAt": "2026-12-14T12:00:00Z",
+    "sourceFetchedAt": "2026-12-15T09:12:30+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "FORVIA HELLA and Chenzhi announced plans for a joint venture in China with an initial focus on headlamps and rear combination lamps. The announcement puts two product families in one programme. At a distributor’s receiving desk, they still need separate records.\n\n## Which sample is in the video?\n\nAn importer opens a supplier folder containing a headlamp photograph, a short clip of a sequential indicator and a quotation for four lamp references. The file names contain only the car model. The importer cannot tell which reference produced the indicator sequence.\n\nAsk for an uninterrupted view that starts with the sample identifier and shows the relevant face of the lamp. Give the left and right units different identifiers. Mark which function the supplier is demonstrating and which functions remain unverified.\n\n## What does the catalogue description establish?\n\nOur 2017–2020 Audi A3 matrix headlight assembly listing mentions daytime running lights and a sequential turn signal. For a sample review, record each feature separately and ask the supplier to match the sample to the quoted part reference and vehicle configuration.\n\nKeep the original reference, market and supporting documents alongside the demonstration. A visual check can settle an appearance question. Vehicle compatibility and any required approvals need their own evidence. The joint venture announcement has no bearing on the origin of this catalogue item."
+  },
+  {
     "slug": "audi-a4-headlamp-box-contents-repair",
     "title": "What comes with an Audi A4 replacement headlamp?",
     "excerpt": "Check which modules and covers ship with a headlamp before booking a repair. The final missing part can set the handover date for the whole vehicle.",
