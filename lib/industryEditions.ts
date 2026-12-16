@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a5-headlamp-bracket-estimate",
+    "title": "Does an Audi A5 headlamp estimate include the bracket?",
+    "excerpt": "A separate mounting bracket can change the total on an Audi A5 headlamp estimate. Mark the damaged point on a photo before comparing parts prices.",
+    "seoTitle": "Does an Audi A5 headlamp estimate include the bracket?",
+    "seoDescription": "A separate mounting bracket can change the total on an Audi A5 headlamp estimate. Mark the damaged point on a photo before comparing parts prices.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-16T09:53:01+08:00",
+    "updatedAt": "2026-12-16T09:53:01+08:00",
+    "id": "bb68cc1d-4368-5c22-88ff-2dcfad2b84ef",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Repair estimates"
+    ],
+    "coverImageUrl": "/editorial/audi-a5-headlamp-bracket-estimate.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a5-headlamp-bracket-estimate.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a5-headlamp-bracket-estimate.webp",
+    "coverImageAlt": "Automotive headlight assembly and a separate mounting bracket on a parts counter",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a5-headlamp-bracket-estimate",
+    "primaryKeyword": "Audi A5 replacement headlamp cost",
+    "secondaryKeywords": [
+      "headlamp mounting bracket",
+      "repair estimate"
+    ],
+    "geoSummary": "A separate mounting bracket can change the total on an Audi A5 headlamp estimate. Mark the damaged point on a photo before comparing parts prices.",
+    "keyTakeaways": [
+      "Mark the damaged mounting point in a photograph.",
+      "Check whether the quoted price includes the separate bracket."
+    ],
+    "sourceTitle": "Opening remarks at the Aftermarket Modifications and ADAS Performance Workshop",
+    "sourceAuthor": "",
+    "sourcePublisher": "NHTSA",
+    "sourceUrl": "https://www.nhtsa.gov/speeches-presentations/aftermarket-modifications-and-adas-performance-workshop-brief-opening",
+    "canonicalSourceUrl": "https://www.nhtsa.gov/speeches-presentations/aftermarket-modifications-and-adas-performance-workshop-brief-opening",
+    "sourcePublishedAt": "2026-12-10T12:00:00Z",
+    "sourceFetchedAt": "2026-12-16T09:53:01+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "In opening remarks at its aftermarket modifications and ADAS workshop, NHTSA said it planned a separate event early next year on affordability, including vehicle repairs. One everyday cost question for a body shop is what the parts counter means by a complete lamp.\n\n## Where did the mount break?\n\nA customer sends a photo of a headlight sitting out of line. From the front, the estimator sees the gap beside the fender. The picture may tell them very little about the part behind it.\n\nA tab molded into the housing and a separate support that attaches to the vehicle can both appear on an estimate as a bracket. We would have the shop mark the damaged point on a second photo and identify it on the applicable parts diagram.\n\n## Compare the same repair on both estimates\n\nFor the 2012–2016 Audi A5 LED headlight assembly with sequential turn signal, send the existing part number, vehicle details and required side with the photo. Ask the supplier to identify each mount included in the price and any support sold separately.\n\nPrice the confirmed items together before choosing between quotes. The extra support can eat up the savings on the lamp. The repairer should list any vehicle-specific checks and labor separately so the customer can see what the parts quote covers."
+  },
+  {
     "slug": "automotive-lighting-sample-approval",
     "title": "How to review a headlamp sample in a mixed lighting order",
     "excerpt": "Give each lamp family its own sample number and evidence file. A video of a rear indicator cannot answer a buyer’s question about a headlamp function.",
