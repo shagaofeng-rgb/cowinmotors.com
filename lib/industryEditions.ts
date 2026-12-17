@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a3-headlamp-build-date",
+    "title": "Which date matters when ordering an Audi A3 headlamp?",
+    "excerpt": "A first registration date can point to the wrong catalogue entry. Check the build month, original lamp number and market before ordering an A3 headlamp.",
+    "seoTitle": "Which date matters when ordering an Audi A3 headlamp?",
+    "seoDescription": "A first registration date can point to the wrong catalogue entry. Check the build month, original lamp number and market before ordering an A3 headlamp.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-17T09:17:41+08:00",
+    "updatedAt": "2026-12-17T09:17:41+08:00",
+    "id": "220471cc-dbd2-5f57-aa65-2653aac409a7",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Vehicle identification"
+    ],
+    "coverImageUrl": "/editorial/audi-a3-headlamp-build-date.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a3-headlamp-build-date.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a3-headlamp-build-date.webp",
+    "coverImageAlt": "Rear views of two automotive headlight housings showing different electrical connectors",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a3-headlamp-build-date",
+    "primaryKeyword": "Audi A3 headlamp production date",
+    "secondaryKeywords": [
+      "vehicle build date",
+      "lamp part number"
+    ],
+    "geoSummary": "A first registration date can point to the wrong catalogue entry. Check the build month, original lamp number and market before ordering an A3 headlamp.",
+    "keyTakeaways": [
+      "Distinguish the production month from first registration.",
+      "Compare the original lamp number with the supplier’s catalogue."
+    ],
+    "sourceTitle": "Report – Vehicles on European roads",
+    "sourceAuthor": "",
+    "sourcePublisher": "European Automobile Manufacturers’ Association (ACEA)",
+    "sourceUrl": "https://www.acea.auto/publication/report-vehicles-on-european-roads-2/",
+    "canonicalSourceUrl": "https://www.acea.auto/publication/report-vehicles-on-european-roads-2/",
+    "sourcePublishedAt": "2026-12-16",
+    "sourceFetchedAt": "2026-12-17T09:17:41+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "ACEA’s Vehicles on European Roads report, published on 16 December, counted almost 260 million cars on EU roads in 2025. Its fleet figures tell a parts buyer how many vehicles are in use and how old they are on average.\n\n## One car can have two different years on file\n\nConsider a used car built in November and first registered the following February. A workshop may put the later year on an enquiry because that is the date the owner has to hand. A parts catalogue may split applications by the production month.\n\nIf a revision falls between those dates, two sensible searches can return different lamps. We would keep both dates on the job card and ask the supplier which one the catalogue uses.\n\n## What the model range on the page means\n\nThe dates in the listing for our 2017–2020 Audi A3 matrix headlight assembly give a workshop a starting point. The original equipment number on the lamp, the vehicle’s market and the lighting package can narrow it further.\n\nA clear photograph of the rear label and connector helps the supplier explain a difference between two candidates. If the original label is missing, request a vehicle-specific catalogue check before settling on a replacement."
+  },
+  {
     "slug": "audi-a5-headlamp-bracket-estimate",
     "title": "Does an Audi A5 headlamp estimate include the bracket?",
     "excerpt": "A separate mounting bracket can change the total on an Audi A5 headlamp estimate. Mark the damaged point on a photo before comparing parts prices.",
