@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "sequential-turn-signal-adaptive-headlight",
+    "title": "Does a sequential turn signal mean the headlamp adapts?",
+    "excerpt": "A moving amber signal shows how the indicator lights up. To establish whether the headlamp changes its light output, look for a separate specification.",
+    "seoTitle": "Does a sequential turn signal mean the headlamp adapts?",
+    "seoDescription": "A moving amber signal shows how the indicator lights up. To establish whether the headlamp changes its light output, look for a separate specification.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-20T12:37:04+08:00",
+    "updatedAt": "2026-12-20T12:37:04+08:00",
+    "id": "6070e3c8-8a39-5831-bb54-459023b69d3a",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Turn signals"
+    ],
+    "coverImageUrl": "/editorial/sequential-turn-signal-adaptive-headlight.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/sequential-turn-signal-adaptive-headlight.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/sequential-turn-signal-adaptive-headlight.webp",
+    "coverImageAlt": "A pair of headlamp housings on a bench with an amber indicator segment lit",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/sequential-turn-signal-adaptive-headlight",
+    "primaryKeyword": "Audi A5 sequential turn signal",
+    "secondaryKeywords": [
+      "lighting functions",
+      "headlamp control"
+    ],
+    "geoSummary": "A moving amber signal shows how the indicator lights up. To establish whether the headlamp changes its light output, look for a separate specification.",
+    "keyTakeaways": [
+      "Check turn signals and headlamp control separately.",
+      "Ask which modules the quoted function needs."
+    ],
+    "sourceTitle": "2026 Automobile Awards: Valeo Wins the Equipment of the Year Award with its Just in Light Smart Lighting System",
+    "sourceAuthor": "",
+    "sourcePublisher": "Valeo",
+    "sourceUrl": "https://www.valeo.com/en/2026-automobile-awards-valeo-wins-the-equipment-of-the-year-award-with-its-just-in-light-smart-lighting-system/",
+    "canonicalSourceUrl": "https://www.valeo.com/en/2026-automobile-awards-valeo-wins-the-equipment-of-the-year-award-with-its-just-in-light-smart-lighting-system/",
+    "sourcePublishedAt": "2026-12-18",
+    "sourceFetchedAt": "2026-12-20T12:37:04+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "On December 18, Valeo announced that its Just in Light system had won the Equipment of the Year award at the 2026 Automobile Awards. Valeo describes a system that adjusts headlamp intensity in real time.\n\n## What a short video actually shows\n\nA parts buyer receives a clip of a lamp on a bench. The amber segments illuminate in sequence. The clip may end before the headlights even come on.\n\nA seller might use the word “dynamic” in both a turn signal description and a discussion of headlamp control. On an order we would give the two functions separate lines and ask the seller to confirm each one against the exact part number.\n\n## What the Audi A5 listing says\n\nOur 2012–2016 Audi A5 LED headlight assembly lists a sequential turn signal. The listing also asks buyers to confirm the original lamp, connector and steering position. It gives no basis for adding Valeo’s award-winning system to the description.\n\nIf retaining an existing automatic lighting function is important, name that function in the enquiry. Ask the supplier to identify any control modules or vehicle equipment on which the answer depends."
+  },
+  {
     "slug": "audi-a3-headlamp-build-date",
     "title": "Which date matters when ordering an Audi A3 headlamp?",
     "excerpt": "A first registration date can point to the wrong catalogue entry. Check the build month, original lamp number and market before ordering an A3 headlamp.",
