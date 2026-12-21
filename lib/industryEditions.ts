@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "customer-pay-headlight-estimate-pair-or-single",
+    "title": "One headlight or a pair? Reading a customer-pay repair estimate",
+    "excerpt": "Write the side and the quantity beside every headlight price. A customer comparing two repair estimates can easily miss that one shop priced a pair.",
+    "seoTitle": "One headlight or a pair? Reading a customer-pay repair estimate",
+    "seoDescription": "Write the side and the quantity beside every headlight price. A customer comparing two repair estimates can easily miss that one shop priced a pair.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-21T09:27:26+08:00",
+    "updatedAt": "2026-12-21T09:27:26+08:00",
+    "id": "4086c371-40e5-5368-8f4a-a946dbae33b6",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight estimates"
+    ],
+    "coverImageUrl": "/editorial/customer-pay-headlight-estimate-pair-or-single.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/customer-pay-headlight-estimate-pair-or-single.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/customer-pay-headlight-estimate-pair-or-single.webp",
+    "coverImageAlt": "Two separate LED headlamp units with one rear housing visible on a workshop bench",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/customer-pay-headlight-estimate-pair-or-single",
+    "primaryKeyword": "Audi A4 headlight estimate per side",
+    "secondaryKeywords": [
+      "headlight pricing",
+      "left and right assemblies"
+    ],
+    "geoSummary": "Write the side and the quantity beside every headlight price. A customer comparing two repair estimates can easily miss that one shop priced a pair.",
+    "keyTakeaways": [
+      "Record the side and quantity on the estimate.",
+      "Separate charges per lamp from charges per vehicle."
+    ],
+    "sourceTitle": "PartsTrader Trends Report: Customer-Pay Collision Repairs Reach 26%: What Does This Mean for Repairers?",
+    "sourceAuthor": "",
+    "sourcePublisher": "PartsTrader via Business Wire",
+    "sourceUrl": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-17-partstrader-trends-report-customer-pay-collision-repairs-reach-26-what-does-this-mean-for-repairers",
+    "canonicalSourceUrl": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-17-partstrader-trends-report-customer-pay-collision-repairs-reach-26-what-does-this-mean-for-repairers",
+    "sourcePublishedAt": "2026-12-17",
+    "sourceFetchedAt": "2026-12-21T09:27:26+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "In its December 17 release, PartsTrader said customer-pay repairs accounted for 26% of repair orders in the first half of 2026 in the data it reviewed. That percentage counts orders. It tells us little about the share of repair spending.\n\n## Two estimates for the same damaged corner\n\nSuppose a car needs a replacement left headlight. One shop quotes a single assembly and the other offers both sides as a set. The second shop may show a lower price per lamp and still ask the owner to spend more.\n\nA useful comparison shows the total for the damaged side, with the other lamp listed as an option if the customer requests it. Identify left and right from the driver's seat so the parts desk and the owner mean the same side.\n\n## What we would check on an A4\n\nFor a 2017–2019 Audi A4 LED DRL headlight assembly enquiry, send the original lamp identification and a clear connector photograph. Include the steering position and the side required.\n\nBefore agreeing on a repair total, ask the shop to mark which charges apply once to the vehicle and which apply to each lamp. That makes the cost of adding the second side easy to see."
+  },
+  {
     "slug": "sequential-turn-signal-adaptive-headlight",
     "title": "Does a sequential turn signal mean the headlamp adapts?",
     "excerpt": "A moving amber signal shows how the indicator lights up. To establish whether the headlamp changes its light output, look for a separate specification.",
