@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "headlight-conversion-enquiries-parts-demand",
+    "title": "How many Audi A3 enquiries are for a headlight conversion?",
+    "excerpt": "Separate requests to restore the existing lights from requests to change the front-end appearance. They can arrive under the same search term.",
+    "seoTitle": "How many Audi A3 enquiries are for a headlight conversion?",
+    "seoDescription": "Separate requests to restore the existing lights from requests to change the front-end appearance. They can arrive under the same search term.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-22T09:16:35+08:00",
+    "updatedAt": "2026-12-22T09:16:35+08:00",
+    "id": "8ed615f4-21d8-50e6-bb85-cf4a23adbdb1",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight conversion"
+    ],
+    "coverImageUrl": "/editorial/headlight-conversion-enquiries-parts-demand.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/headlight-conversion-enquiries-parts-demand.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/headlight-conversion-enquiries-parts-demand.webp",
+    "coverImageAlt": "A headlamp in a packing tray and a second unit showing its rear housing at a parts counter",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/headlight-conversion-enquiries-parts-demand",
+    "primaryKeyword": "Audi A3 headlight conversion demand",
+    "secondaryKeywords": [
+      "replacement lamps",
+      "facelift enquiries"
+    ],
+    "geoSummary": "Separate requests to restore the existing lights from requests to change the front-end appearance. They can arrive under the same search term.",
+    "keyTakeaways": [
+      "Count conversion enquiries separately from repairs.",
+      "Ask which front end the owner wants to keep."
+    ],
+    "sourceTitle": "12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1%",
+    "sourceAuthor": "",
+    "sourcePublisher": "Gasgoo",
+    "sourceUrl": "https://auto.gasgoo.com/news/202612/18I70481500C110.shtml",
+    "canonicalSourceUrl": "https://auto.gasgoo.com/news/202612/18I70481500C110.shtml",
+    "sourcePublishedAt": "2026-12-18",
+    "sourceFetchedAt": "2026-12-22T09:16:35+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "On December 18, Gasgoo reported a forecast of about 1.82 million retail sales of passenger cars in China for December under the narrower industry definition. A distributor planning stock for older cars still needs to know what owners are asking repair shops to change.\n\n## What a search for A3 headlights can mean\n\nImagine a dealer receiving 20 enquiries with those words. Eleven customers want to replace damaged units and six want to change the look of their cars. Three have sent a picture without saying what they want changed.\n\nSo far only six customers have asked for a conversion. We would ask the three customers for a picture of the front end they want to keep or achieve.\n\n## The detail to confirm before quoting\n\nOur 2013–2016 Audi A3 LED DRL facelift conversion headlight assembly is listed for a conversion enquiry. Compare the current front end, lamp label and connector with the proposed configuration before offering a parts list.\n\nKeep the customer’s original request with the eventual order. A month later the buyer can see which conversion enquiries became sales and which were resolved with a replacement in the original style."
+  },
+  {
     "slug": "customer-pay-headlight-estimate-pair-or-single",
     "title": "One headlight or a pair? Reading a customer-pay repair estimate",
     "excerpt": "Write the side and the quantity beside every headlight price. A customer comparing two repair estimates can easily miss that one shop priced a pair.",
