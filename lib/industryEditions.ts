@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a3-headlight-orders-per-selling-day",
+    "title": "Are Audi A3 headlight orders rising per selling day?",
+    "excerpt": "Count the days your parts counter was open for orders. Two extra trading days can raise a monthly total while leaving demand per day unchanged.",
+    "seoTitle": "Are Audi A3 headlight orders rising per selling day?",
+    "seoDescription": "Count the days your parts counter was open for orders. Two extra trading days can raise a monthly total while leaving demand per day unchanged.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-26T09:14:25+08:00",
+    "updatedAt": "2026-12-26T09:14:25+08:00",
+    "id": "3269a776-8179-536e-824a-33b2f5ef4518",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight conversion"
+    ],
+    "coverImageUrl": "/editorial/audi-a3-headlight-orders-per-selling-day.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a3-headlight-orders-per-selling-day.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a3-headlight-orders-per-selling-day.webp",
+    "coverImageAlt": "Headlamp assemblies showing the lens and rear connectors on a parts counter",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a3-headlight-orders-per-selling-day",
+    "primaryKeyword": "Audi A3 headlight orders per selling day",
+    "secondaryKeywords": [
+      "headlight inventory",
+      "sales per trading day"
+    ],
+    "geoSummary": "Count the days your parts counter was open for orders. Two extra trading days can raise a monthly total while leaving demand per day unchanged.",
+    "keyTakeaways": [
+      "Compare confirmed orders per open day.",
+      "Use the same fitment group in both months."
+    ],
+    "sourceTitle": "December new-vehicle payments expected to hit record $855",
+    "sourceAuthor": "",
+    "sourcePublisher": "CBT News",
+    "sourceUrl": "https://www.cbtnews.com/december-new-vehicle-payments-855/",
+    "canonicalSourceUrl": "https://www.cbtnews.com/december-new-vehicle-payments-855/",
+    "sourcePublishedAt": "2026-12-22",
+    "sourceFetchedAt": "2026-12-26T09:14:25+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "CBT News reported on December 22 that J.D. Power and GlobalData forecast December US new-vehicle retail sales growth of 8.2% before adjusting for selling days and 0.5% after adjustment. The month had two additional selling days compared with December 2025.\n\n## Try the calculation on one part number\n\nThe forecast covers new vehicles. A parts counter can use the same calendar adjustment on its own orders. Suppose it booked 40 confirmed conversion orders over 20 open days last month and 44 orders over 22 days this month.\n\nThe total rose by 10%. Both months averaged two orders per open day. At that pace, the starting estimate for a 20-day month is 40 orders before allowing for local promotions or a backlog.\n\n## Keep the fitment group consistent\n\nFor the Audi A3 2013–2016 LED DRL conversion headlight assembly, we would count orders against the same original lamp type, connector and steering configuration. Keep unresolved enquiries in a separate column.\n\nThat gives the buyer two useful figures for the next order cycle. One measures the daily pace of confirmed sales. The other shows how many customers still need a fitment check."
+  },
+  {
     "slug": "headlight-conversion-enquiries-parts-demand",
     "title": "How many Audi A3 enquiries are for a headlight conversion?",
     "excerpt": "Separate requests to restore the existing lights from requests to change the front-end appearance. They can arrive under the same search term.",
