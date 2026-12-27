@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "headlight-conversion-front-rear-photos",
+    "title": "Why the parts desk asks for a photo of the back of a headlight",
+    "excerpt": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
+    "seoTitle": "Why the parts desk asks for a photo of the back of a headlight",
+    "seoDescription": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "id": "68a92f42-9d6b-5a8d-bf11-81ff95a9462b",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight conversion"
+    ],
+    "coverImageUrl": "/editorial/headlight-conversion-front-rear-photos.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/headlight-conversion-front-rear-photos.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/headlight-conversion-front-rear-photos.webp",
+    "coverImageAlt": "Two headlight assemblies showing the front light guide and rear electrical connector",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/headlight-conversion-front-rear-photos",
+    "primaryKeyword": "Audi A3 headlight conversion fitment photos",
+    "secondaryKeywords": [
+      "headlamp connector",
+      "original part number"
+    ],
+    "geoSummary": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
+    "keyTakeaways": [
+      "Send the original lamp label and a connector photo.",
+      "Identify the side of the vehicle and steering position."
+    ],
+    "sourceTitle": "〖图〗大嘴格栅配星徽灯组 中期改款奔驰C级谍照曝光_汽车之家",
+    "sourceAuthor": "",
+    "sourcePublisher": "Autohome",
+    "sourceUrl": "https://www.autohome.com.cn/news/202612/1319217.html",
+    "canonicalSourceUrl": "https://www.autohome.com.cn/news/202612/1319217.html",
+    "sourcePublishedAt": "2026-12-26",
+    "sourceFetchedAt": "2026-12-27T09:27:20+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "On December 26, Autohome published spy photos of a Mercedes-Benz C-Class test car with a star pattern in the daytime running lights. The photos show a car under test. Production details could still change.\n\n## Two photos can answer different questions\n\nA shopper may send a cropped image with one strip of light circled. That tells the parts desk which effect caught the shopper’s eye. It rarely shows the housing, the mounting points or the electrical connector on the car in the shop.\n\nTake a separate enquiry about the Audi A3 2013–2016 LED DRL conversion headlight assembly. A buyer can attach the preferred front view to the vehicle details. Keep the photo of the original lamp in the same enquiry.\n\n## Ask the workshop for the other side\n\nWhere available, include a clear view of the original part number and a separate picture of the connector face. Identify the side of the vehicle and whether it is left- or right-hand drive.\n\nIf a sticker is unreadable, mark the number as unconfirmed. The seller can ask for the missing fitment evidence before quoting a pair. A close visual match alone leaves that question open."
+  },
+  {
     "slug": "audi-a3-headlight-orders-per-selling-day",
     "title": "Are Audi A3 headlight orders rising per selling day?",
     "excerpt": "Count the days your parts counter was open for orders. Two extra trading days can raise a monthly total while leaving demand per day unchanged.",
