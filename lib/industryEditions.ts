@@ -3,13 +3,13 @@ import type { NewsArticle } from "./news";
 export const industryEditions: NewsArticle[] = [
   {
     "slug": "headlight-conversion-front-rear-photos",
-    "title": "Why the parts desk asks for a photo of the back of a headlight",
-    "excerpt": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
-    "seoTitle": "Why the parts desk asks for a photo of the back of a headlight",
-    "seoDescription": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
+    "title": "Audi A3 LED headlight conversions start with a photo of the old lamp",
+    "excerpt": "When a customer texts a photo of the running lights they want, ask the workshop for one more picture. Turn the old lamp around.",
+    "seoTitle": "Audi A3 LED headlight conversions start with a photo of the old lamp",
+    "seoDescription": "When a customer texts a photo of the running lights they want, ask the workshop for one more picture. Turn the old lamp around.",
     "authorName": "Cowinmotors",
     "publishedAt": "2026-12-27T09:27:20+08:00",
-    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T11:24:40+08:00",
     "id": "68a92f42-9d6b-5a8d-bf11-81ff95a9462b",
     "siteId": "cowinmotors",
     "status": "published",
@@ -32,10 +32,10 @@ export const industryEditions: NewsArticle[] = [
       "headlamp connector",
       "original part number"
     ],
-    "geoSummary": "A front view shows the daytime running light a customer wants. A photo of the existing lamp’s rear label can save a second round of parts enquiries.",
+    "geoSummary": "When a customer texts a photo of the running lights they want, ask the workshop for one more picture. Turn the old lamp around.",
     "keyTakeaways": [
-      "Send the original lamp label and a connector photo.",
-      "Identify the side of the vehicle and steering position."
+      "Send the original lamp reference and a connector photo.",
+      "State the lamp side and steering position separately."
     ],
     "sourceTitle": "〖图〗大嘴格栅配星徽灯组 中期改款奔驰C级谍照曝光_汽车之家",
     "sourceAuthor": "",
@@ -46,7 +46,7 @@ export const industryEditions: NewsArticle[] = [
     "sourceFetchedAt": "2026-12-27T09:27:20+08:00",
     "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
     "products": [],
-    "content": "On December 26, Autohome published spy photos of a Mercedes-Benz C-Class test car with a star pattern in the daytime running lights. The photos show a car under test. Production details could still change.\n\n## Two photos can answer different questions\n\nA shopper may send a cropped image with one strip of light circled. That tells the parts desk which effect caught the shopper’s eye. It rarely shows the housing, the mounting points or the electrical connector on the car in the shop.\n\nTake a separate enquiry about the Audi A3 2013–2016 LED DRL conversion headlight assembly. A buyer can attach the preferred front view to the vehicle details. Keep the photo of the original lamp in the same enquiry.\n\n## Ask the workshop for the other side\n\nWhere available, include a clear view of the original part number and a separate picture of the connector face. Identify the side of the vehicle and whether it is left- or right-hand drive.\n\nIf a sticker is unreadable, mark the number as unconfirmed. The seller can ask for the missing fitment evidence before quoting a pair. A close visual match alone leaves that question open."
+    "content": "Autohome’s December 26 photos of a Mercedes-Benz C-Class test car showed star-shaped daytime running lights. The test design could change. Photos like these make it easy to describe a look, but the parts counter still has to match a housing and connector to a specific vehicle.\n\n## What to keep in an A3 enquiry\n\nFor a separate Audi enquiry, a shop considering our Audi A3 2013–2016 LED DRL conversion headlight assembly can use the front view to agree on the LED daytime running light design with the owner. The next photo should show the original lamp label clearly enough to read the part number.\n\nAsk for a straight-on view of the connector face too. Keep both images with the model year and steering position. If the car has already had a front-end conversion, mention it in the enquiry.\n\n## Two meanings of left and right\n\nThe side of the lamp and the side of the steering wheel are separate details. A left-hand-drive car may need a right-hand lamp. Spell out both before the wholesaler prices the job.\n\nSend Cowinmotors the original reference, connector details and the side required. Tell us whether to quote one assembly, a pair or a batch for stock. Where a reference is unreadable, we’ll need more information before confirming fitment."
   },
   {
     "slug": "audi-a3-headlight-orders-per-selling-day",
