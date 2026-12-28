@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a3-matrix-sequential-headlight-overlap",
+    "title": "Two Audi A3 headlight listings cover 2018. Which one should you order?",
+    "excerpt": "Search our catalogue for a 2018 Audi A3 and you’ll find two headlight listings with sequential signals. The year and the turn signal still leave you with two choices.",
+    "seoTitle": "Two Audi A3 headlight listings cover 2018. Which one should you order?",
+    "seoDescription": "Search our catalogue for a 2018 Audi A3 and you’ll find two headlight listings with sequential signals. The year and the turn signal still leave you with two choices.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-28T09:22:59+08:00",
+    "updatedAt": "2026-12-28T09:22:59+08:00",
+    "id": "6d81c7b3-98c5-5eb6-a2b6-436f5dbf28bf",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight conversion"
+    ],
+    "coverImageUrl": "/editorial/audi-a3-matrix-sequential-headlight-overlap.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a3-matrix-sequential-headlight-overlap.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a3-matrix-sequential-headlight-overlap.webp",
+    "coverImageAlt": "Two separate unbranded headlamp assemblies on an automotive parts counter",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a3-matrix-sequential-headlight-overlap",
+    "primaryKeyword": "2018 Audi A3 matrix headlight fitment",
+    "secondaryKeywords": [
+      "sequential turn signal",
+      "original part number"
+    ],
+    "geoSummary": "Search our catalogue for a 2018 Audi A3 and you’ll find two headlight listings with sequential signals. The year and the turn signal still leave you with two choices.",
+    "keyTakeaways": [
+      "Check the original lamp number and control functions.",
+      "Confirm the specification before placing a batch order."
+    ],
+    "sourceTitle": "全新奇瑞艾瑞泽7/腾势Z等 2026年第53周新车预告",
+    "sourceAuthor": "",
+    "sourcePublisher": "Autohome",
+    "sourceUrl": "https://www.autohome.com.cn/news/202612/1319219.html?from=m&platform-key=pc",
+    "canonicalSourceUrl": "https://www.autohome.com.cn/news/202612/1319219.html?from=m&platform-key=pc",
+    "sourcePublishedAt": "2026-12-27",
+    "sourceFetchedAt": "2026-12-28T09:22:59+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "Autohome’s December 27 preview of the coming week’s launches included both fuel and plug-in hybrid versions of the new Chery Arrizo 7 under one model heading. A launch preview can group several versions together. At the parts counter, those versions need separate checks before they share a stock code.\n\n## Where the A3 ranges overlap\n\nTake an independent example from our Audi range. The Audi A3 matrix headlight assembly for 2017–2020 and the LED sequential DRL assembly listed for 2013–2020 both cover 2018 in their catalogue ranges. Both descriptions mention sequential turn signals.\n\nAsk the workshop which lighting functions the replacement needs to retain. A request for a sweeping indicator tells you how the signal should look. It doesn’t tell you whether the original lamp uses matrix control or what the car’s electronics will support.\n\n## A sample order that the workshop can verify\n\nKeep the two catalogue references on separate lines until the installer has checked the original part number, control modules and connector. Have the workshop confirm the supported functions before committing to a batch.\n\nFor a fitment review, send Cowinmotors the original reference and the functions you need. State the steering side and whether you want a left lamp, right lamp or pair. We’d quote a sample for the confirmed configuration first."
+  },
+  {
     "slug": "headlight-conversion-front-rear-photos",
     "title": "Audi A3 LED headlight conversions start with a photo of the old lamp",
     "excerpt": "When a customer texts a photo of the running lights they want, ask the workshop for one more picture. Turn the old lamp around.",
