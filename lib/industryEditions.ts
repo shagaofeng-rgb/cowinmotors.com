@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a4-headlight-assembly-parts-included",
+    "title": "What comes in the box with an Audi A4 replacement headlight?",
+    "excerpt": "Turn the damaged headlight over. If the module housing is cracked too, will the replacement assembly include that part?",
+    "seoTitle": "What comes in the box with an Audi A4 replacement headlight?",
+    "seoDescription": "Turn the damaged headlight over. If the module housing is cracked too, will the replacement assembly include that part?",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-29T10:47:12+08:00",
+    "updatedAt": "2026-12-29T10:47:12+08:00",
+    "id": "94eb5ed0-adcd-5df5-bcee-d0d13468aba6",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight assembly"
+    ],
+    "coverImageUrl": "/editorial/audi-a4-headlight-assembly-parts-included.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a4-headlight-assembly-parts-included.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a4-headlight-assembly-parts-included.webp",
+    "coverImageAlt": "Rear housing of a headlight on a padded counter with connector openings and a finned module",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a4-headlight-assembly-parts-included",
+    "primaryKeyword": "Audi A4 headlight assembly contents",
+    "secondaryKeywords": [
+      "headlamp module",
+      "2008–2012 Audi A4 DRL"
+    ],
+    "geoSummary": "Turn the damaged headlight over. If the module housing is cracked too, will the replacement assembly include that part?",
+    "keyTakeaways": [
+      "Confirm which modules are included.",
+      "Separate the parts quote from workshop programming."
+    ],
+    "sourceTitle": "Technology, parts drive up collision repair costs at Bismarck body shops",
+    "sourceAuthor": "",
+    "sourcePublisher": "KFYR-TV",
+    "sourceUrl": "https://www.kfyrtv.com/2026/12/25/technology-parts-drive-up-collision-repair-costs-bismarck-body-shops/",
+    "canonicalSourceUrl": "https://www.kfyrtv.com/2026/12/25/technology-parts-drive-up-collision-repair-costs-bismarck-body-shops/",
+    "sourcePublishedAt": "2026-12-24",
+    "sourceFetchedAt": "2026-12-29T10:47:12+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "In a December 24 report from Bismarck, North Dakota, KFYR-TV spoke with collision shops about parts and labor costs. One shop described how the price of a fully equipped headlight can run well into four figures. That was a local cost example across vehicles. The A4 below is a separate example from our catalogue.\n\n## Give the housing and electronics separate lines\n\nOur Audi A4 DRL, RS style headlight assembly lists the 2008–2012 A4 range. The DRL description identifies a lighting feature. It doesn’t tell a shop which control modules come in the carton or which original components can be transferred.\n\nFor a sample order, ask the supplier to mark each required component as included, supplied separately or to be retained from the car. If an original part is damaged, call that out before the quote is issued.\n\n## A useful photo for the parts desk\n\nShow the back of the original lamp with the labels and module positions visible. Have the workshop confirm any vehicle-specific programming or calibration work separately.\n\nUse the product enquiry to give us the original lamp number, steering side and side of the car. Ask for the contents of one sample box in writing before you order a pair."
+  },
+  {
     "slug": "audi-a3-matrix-sequential-headlight-overlap",
     "title": "Two Audi A3 headlight listings cover 2018. Which one should you order?",
     "excerpt": "Search our catalogue for a 2018 Audi A3 and you’ll find two headlight listings with sequential signals. The year and the turn signal still leave you with two choices.",
