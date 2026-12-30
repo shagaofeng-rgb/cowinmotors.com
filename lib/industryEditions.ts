@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "bmw-e70-xenon-glare-headlight-aim",
+    "title": "BMW E70 xenon glare and the case for checking aim first",
+    "excerpt": "When a driver says other motorists keep flashing their lights, ask whether it happens with an empty car or only when the back is loaded.",
+    "seoTitle": "BMW E70 xenon glare and the case for checking aim first",
+    "seoDescription": "When a driver says other motorists keep flashing their lights, ask whether it happens with an empty car or only when the back is loaded.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-30T10:34:23+08:00",
+    "updatedAt": "2026-12-30T10:34:23+08:00",
+    "id": "6a5caf7a-ae79-5159-bf9a-f2f4dfd30e79",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight assembly"
+    ],
+    "coverImageUrl": "/editorial/bmw-e70-xenon-glare-headlight-aim.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/bmw-e70-xenon-glare-headlight-aim.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/bmw-e70-xenon-glare-headlight-aim.webp",
+    "coverImageAlt": "An optical beam setter in front of an SUV projector headlamp in a workshop",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/bmw-e70-xenon-glare-headlight-aim",
+    "primaryKeyword": "BMW E70 xenon headlight aim",
+    "secondaryKeywords": [
+      "headlamp alignment",
+      "6311 7240 787"
+    ],
+    "geoSummary": "When a driver says other motorists keep flashing their lights, ask whether it happens with an empty car or only when the back is loaded.",
+    "keyTakeaways": [
+      "Ask for beam alignment findings before ordering.",
+      "Check the fitted reference and connector."
+    ],
+    "sourceTitle": "Icelandic Transport Authority Highlights the Importance of Proper Headlight Adjustment",
+    "sourceAuthor": "",
+    "sourcePublisher": "Icelandic Transport Authority",
+    "sourceUrl": "https://island.is/en/o/transport-authority/news/icelandic-transport-authority-highlights-the-importance-of-proper-headlight-adjustment",
+    "canonicalSourceUrl": "https://island.is/en/o/transport-authority/news/icelandic-transport-authority-highlights-the-importance-of-proper-headlight-adjustment",
+    "sourcePublishedAt": "2026-12-11",
+    "sourceFetchedAt": "2026-12-30T10:34:23+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "The Icelandic Transport Authority’s December 11 reminder on headlight adjustment listed vehicle height, load and headlight alignment among the factors that can affect glare.\n\n## What changed since the last check?\n\nFor a parts counter, that’s a reason to ask the repairer for the beam check before ordering a new lamp. If the complaint follows a change in ride height, the workshop needs to investigate that change. A fresh housing can still point in the wrong direction.\n\nA cracked mounting point changes the enquiry. If the workshop confirms the lamp can no longer hold its adjustment and needs replacing, compare the old unit with the BMW E70 xenon headlight assembly listed for 2011–2013 under reference 6311 7240 787.\n\n## A match needs more than the year\n\nCheck the reference on the fitted unit, lamp side, connector and steering position. If those details disagree with the listing, hold the order. A similar lens shape won’t settle fitment.\n\nUse the product enquiry to give us those details and the quantity. Ask for a fitment check on one unit before stocking it. The workshop should include a final aim check in its own estimate."
+  },
+  {
     "slug": "audi-a4-headlight-assembly-parts-included",
     "title": "What comes in the box with an Audi A4 replacement headlight?",
     "excerpt": "Turn the damaged headlight over. If the module housing is cracked too, will the replacement assembly include that part?",
