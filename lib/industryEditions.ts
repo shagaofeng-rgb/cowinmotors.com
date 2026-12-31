@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "cayenne-headlamp-missing-part-label",
+    "title": "Ordering a Cayenne headlamp when the original label is gone",
+    "excerpt": "A body shop normally sends its parts supplier a photo of the label on the old light. What do you ask for when both lights have gone?",
+    "seoTitle": "Ordering a Cayenne headlamp when the original label is gone",
+    "seoDescription": "A body shop normally sends its parts supplier a photo of the label on the old light. What do you ask for when both lights have gone?",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2026-12-31T09:19:38+08:00",
+    "updatedAt": "2026-12-31T09:19:38+08:00",
+    "id": "639e8dda-3885-5bd4-90cf-f2769fb67d26",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight assembly"
+    ],
+    "coverImageUrl": "/editorial/cayenne-headlamp-missing-part-label.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/cayenne-headlamp-missing-part-label.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/cayenne-headlamp-missing-part-label.webp",
+    "coverImageAlt": "Headlamp on a padded bench with an empty lamp opening on an SUV in the background",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/cayenne-headlamp-missing-part-label",
+    "primaryKeyword": "Cayenne headlamp missing label",
+    "secondaryKeywords": [
+      "958.1",
+      "958.2"
+    ],
+    "geoSummary": "A body shop normally sends its parts supplier a photo of the label on the old light. What do you ask for when both lights have gone?",
+    "keyTakeaways": [
+      "Check previous invoices for the missing part number.",
+      "Verify front-end changes and mounting points."
+    ],
+    "sourceTitle": "People Keep Stealing Headlights Right Out of Porsches and There are Some Theories",
+    "sourceAuthor": "",
+    "sourcePublisher": "Guessing Headlights via Yahoo Autos",
+    "sourceUrl": "https://autos.yahoo.com/people-and-culture/articles/people-keep-stealing-headlights-porsches-134520057.html",
+    "canonicalSourceUrl": "https://autos.yahoo.com/people-and-culture/articles/people-keep-stealing-headlights-porsches-134520057.html",
+    "sourcePublishedAt": "2026-12-27",
+    "sourceFetchedAt": "2026-12-31T09:19:38+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "On December 27, 2026, Henry Kelsall wrote in Guessing Headlights, carried by Yahoo Autos, about Porsche headlamp thefts. The London footage in the story first circulated in 2025. The report also mentions the Cayenne among the models targeted.\n\n## Look for a record of the last repair\n\nOur Cayenne headlamp listing covers two entries, the 2011–2014 958.1 and the 2015–2017 958.2. We’d keep those on different lines in a parts inquiry. The listing describes an RS-style assembly. A customer who wants the original look may need another option.\n\nA previous invoice may give you the missing reference. If the vehicle has had a front-end conversion, the factory build record alone may describe a lamp that no longer fits. Compare it with a photo of the vehicle before the loss.\n\n## What’s left at the mounting points?\n\nEven a correctly matched light needs sound mounting points. Have the shop describe the remaining mounts and wiring, and ask for any additional fittings to be priced separately.\n\nFor a fitment check, give us the model year, 958 version, steering side and which lights are missing. Include any traceable part numbers and tell us if the front end has been changed."
+  },
+  {
     "slug": "bmw-e70-xenon-glare-headlight-aim",
     "title": "BMW E70 xenon glare and the case for checking aim first",
     "excerpt": "When a driver says other motorists keep flashing their lights, ask whether it happens with an empty car or only when the back is loaded.",
