@@ -4,14 +4,33 @@ import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { RefreshCw } from "lucide-react";
 
+// Skip background work. On return, catch up once only if an update was due.
+function pollWhileVisible(run: () => void, intervalMs: number) {
+  let timer: number | undefined;
+  let due = Date.now() + intervalMs;
+  function syncVisibility() {
+    if (timer !== undefined) window.clearTimeout(timer);
+    timer = undefined;
+    if (document.visibilityState !== "visible") return;
+    const now = Date.now();
+    if (now >= due) {
+      due = now + intervalMs;
+      run();
+    }
+    timer = window.setTimeout(syncVisibility, due - now);
+  }
+
+  document.addEventListener("visibilitychange", syncVisibility);
+  syncVisibility();
+  return () => {
+    if (timer !== undefined) window.clearTimeout(timer);
+    document.removeEventListener("visibilitychange", syncVisibility);
+  };
+}
+
 export function AdminLiveRefresh({ intervalMs = 30_000 }: { intervalMs?: number }) {
   const router = useRouter();
-  useEffect(() => {
-    const timer = window.setInterval(() => {
-      router.refresh();
-    }, intervalMs);
-    return () => window.clearInterval(timer);
-  }, [intervalMs, router]);
+  useEffect(() => pollWhileVisible(() => router.refresh(), intervalMs), [intervalMs, router]);
 
   return (
     <div className="admin-live-status" aria-live="polite">
