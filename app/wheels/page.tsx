@@ -1,19 +1,11 @@
-import type { Metadata } from "next";
-import { CategoryShowcase } from "@/components/CategoryShowcase";
-import { categoryPageMetadata, readCategorySearchParams } from "@/lib/category-url";
+import Category, { generateMetadata as categoryMetadata } from "../catalog-query/wheels/view";
 
-const basePath = "/wheels";
-const baseMetadata = {
-  title: "Forged Automotive Wheels by Fitment",
-  description: "Browse forged automotive wheels with diameter, PCD, offset, center bore, finish, and export quotation support.",
-};
-
-type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
-
-export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
-  return categoryPageMetadata({ ...baseMetadata, basePath, params: readCategorySearchParams(await searchParams) });
+// The default listing is entirely repository-backed. All selections and
+// pagination use the same renderer with live parameters in middleware.
+export function generateMetadata() {
+  return categoryMetadata({ searchParams: Promise.resolve({}) });
 }
 
-export default async function WheelsPage({ searchParams }: Props) {
-  return <CategoryShowcase category="wheels" params={readCategorySearchParams(await searchParams)} />;
+export default function Directory() {
+  return Category({ searchParams: Promise.resolve({}) });
 }

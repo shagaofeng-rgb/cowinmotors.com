@@ -41,6 +41,16 @@ export function middleware(request: NextRequest) {
   if (request.method === "POST" && request.nextUrl.pathname === "/") {
     return NextResponse.rewrite(new URL("/api/webhook/send_article", request.url));
   }
+  if (pathname === "/catalog-query" || pathname.startsWith("/catalog-query/")) {
+    return new NextResponse(null, { status: 404 });
+  }
+  if ((request.method === "GET" || request.method === "HEAD") &&
+      ["/products", "/headlights", "/tail-lights", "/wheels", "/exhaust"].includes(pathname) &&
+      ["category", "make", "q", "year", "page", "sort"].some(key => request.nextUrl.searchParams.has(key))) {
+    const target = request.nextUrl.clone();
+    target.pathname = "/catalog-query" + pathname;
+    return NextResponse.rewrite(target);
+  }
   return NextResponse.next();
 }
 
