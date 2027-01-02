@@ -9,7 +9,7 @@ export const industryEditions: NewsArticle[] = [
     "seoDescription": "A lighting inspection can end with an adjustment or a parts order. Count confirmed replacements by side before stocking an Audi A4 headlamp.",
     "authorName": "Cowinmotors",
     "publishedAt": "2027-01-02T10:02:40+08:00",
-    "updatedAt": "2027-01-02T10:02:40+08:00",
+    "updatedAt": "2027-01-02T10:09:20+08:00",
     "id": "2218c48e-a435-5b6e-a1f2-a12c7e56fa08",
     "siteId": "cowinmotors",
     "status": "published",
@@ -27,15 +27,15 @@ export const industryEditions: NewsArticle[] = [
     "coverImageWidth": 1440,
     "coverImageHeight": 810,
     "canonicalUrl": "https://www.cowinmotors.com/news/audi-a4-led-headlamp-fault-stock-order",
-    "primaryKeyword": "Cayenne headlamp missing label",
+    "primaryKeyword": "Audi A4 LED headlamp stock",
     "secondaryKeywords": [
-      "958.1",
-      "958.2"
+      "left and right headlamp fitment",
+      "2020–2024 A4 sequential turn signal"
     ],
     "geoSummary": "A lighting inspection can end with an adjustment or a parts order. Count confirmed replacements by side before stocking an Audi A4 headlamp.",
     "keyTakeaways": [
-      "Check previous invoices for the missing part number.",
-      "Verify front-end changes and mounting points."
+      "Count complete headlamp orders separately from aim adjustments.",
+      "Group confirmed A4 orders by lamp side, connector and drive side."
     ],
     "sourceTitle": "Licht-Sicht-Test 2026 zeigt positive Entwicklung bei der Fahrzeugbeleuchtung: BIV Kfz",
     "sourceAuthor": "",

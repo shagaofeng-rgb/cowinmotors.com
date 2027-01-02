@@ -6,7 +6,7 @@ import { getNewsArticle, getNewsCategories, getPublishedNews } from "@/lib/news"
 export const PUBLIC_EDITORIAL_TAG = "public-editorial";
 const policy = { revalidate: 7200, tags: [PUBLIC_EDITORIAL_TAG] };
 
-export const readPublicNewsArticle = cache(unstable_cache(getNewsArticle, ["published-news-article", "2027-01-02"], policy));
+export const readPublicNewsArticle = cache(unstable_cache(getNewsArticle, ["published-news-article", "2027-01-02-a4"], policy));
 export const readPublicBlogArticle = cache(unstable_cache(getPublishedBlogArticle, ["published-blog-article"], policy));
 export const readPublicNewsCategories = unstable_cache(getNewsCategories, ["published-news-topics", "2027-01-02"], policy);
 export const readPublicNewsPage = unstable_cache(getPublishedNews, ["published-news-page", "2027-01-02"], policy);
