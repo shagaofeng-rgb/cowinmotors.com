@@ -2,6 +2,53 @@ import type { NewsArticle } from "./news";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "audi-a4-led-headlamp-fault-stock-order",
+    "title": "How many Audi A4 LED headlamps should a parts desk stock?",
+    "excerpt": "A lighting inspection can end with an adjustment or a parts order. Count confirmed replacements by side before stocking an Audi A4 headlamp.",
+    "seoTitle": "How many Audi A4 LED headlamps should a parts desk stock?",
+    "seoDescription": "A lighting inspection can end with an adjustment or a parts order. Count confirmed replacements by side before stocking an Audi A4 headlamp.",
+    "authorName": "Cowinmotors",
+    "publishedAt": "2027-01-02T10:02:40+08:00",
+    "updatedAt": "2027-01-02T10:02:40+08:00",
+    "id": "2218c48e-a435-5b6e-a1f2-a12c7e56fa08",
+    "siteId": "cowinmotors",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Automotive Lighting",
+    "tags": [
+      "Vehicle Lighting",
+      "Headlight assembly"
+    ],
+    "coverImageUrl": "/editorial/audi-a4-led-headlamp-fault-stock-order.webp",
+    "coverImageSourceUrl": "https://www.cowinmotors.com/editorial/audi-a4-led-headlamp-fault-stock-order.webp",
+    "coverImagePageUrl": "https://www.cowinmotors.com/editorial/audi-a4-led-headlamp-fault-stock-order.webp",
+    "coverImageAlt": "One LED headlamp facing forward and another showing its rear connections on a parts counter",
+    "coverImageWidth": 1440,
+    "coverImageHeight": 810,
+    "canonicalUrl": "https://www.cowinmotors.com/news/audi-a4-led-headlamp-fault-stock-order",
+    "primaryKeyword": "Cayenne headlamp missing label",
+    "secondaryKeywords": [
+      "958.1",
+      "958.2"
+    ],
+    "geoSummary": "A lighting inspection can end with an adjustment or a parts order. Count confirmed replacements by side before stocking an Audi A4 headlamp.",
+    "keyTakeaways": [
+      "Check previous invoices for the missing part number.",
+      "Verify front-end changes and mounting points."
+    ],
+    "sourceTitle": "Licht-Sicht-Test 2026 zeigt positive Entwicklung bei der Fahrzeugbeleuchtung: BIV Kfz",
+    "sourceAuthor": "",
+    "sourcePublisher": "BIV-Kfz",
+    "sourceUrl": "https://www.biv-kfz.de/aktuelles/detail/licht-sicht-test-2026-zeigt-positive-entwicklung-bei-der-fahrzeugbeleuchtung/",
+    "canonicalSourceUrl": "https://www.biv-kfz.de/aktuelles/detail/licht-sicht-test-2026-zeigt-positive-entwicklung-bei-der-fahrzeugbeleuchtung/",
+    "sourcePublishedAt": "2026-11-25",
+    "sourceFetchedAt": "2027-01-02T10:02:40+08:00",
+    "editorialNote": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+    "products": [],
+    "content": "Germany’s BIV-Kfz reported on 25 November 2026 that 18.2% of vehicles checked in the Licht-Sicht-Test had a main headlamp issue. That figure covers the vehicles inspected across makes. It gives no replacement rate for a particular Audi.\n\n## Pull the workshop tickets\n\nLeave out jobs closed after an aim adjustment. Keep electrical faults awaiting diagnosis in a separate pile. For the remaining jobs, count how many workshops actually requested a complete left or right assembly.\n\nOur 2020–2024 Audi A4 LED headlight assembly lists a projector lens, daytime running lights and a sequential turn signal. A ticket that says only “A4 LED” still needs a check against the original lamp, connector and drive side. Left-hand drive and a left-hand lamp describe two different things.\n\n## Build the first order from repeat matches\n\nSuppose three workshops request left assemblies but only two share the same confirmed specification. Price those two together. Keep the third on its own until the workshop identifies the unit.\n\nFor a fitment check, give us the model year, original part number, steering position, lamp side and connector details. Include the quantity for each match and ask which modules come in the box."
+  },
+  {
     "slug": "cayenne-headlamp-missing-part-label",
     "title": "Ordering a Cayenne headlamp when the original label is gone",
     "excerpt": "A body shop normally sends its parts supplier a photo of the label on the old light. What do you ask for when both lights have gone?",
