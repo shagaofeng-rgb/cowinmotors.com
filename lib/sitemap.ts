@@ -3,6 +3,7 @@ import { revalidateTag, unstable_cache } from "next/cache";
 import { googleSubmissionWindow, isRetryableGoogleStatus, submitGoogleSitemapWithRetry, type GoogleSubmissionResult } from "@/lib/google-submission-schedule";
 import { ensureCoreSchema, getSql } from "@/lib/database";
 import { getPublishedNews } from "@/lib/news";
+import { industryEditions } from "@/lib/industryEditions";
 import { getPublishedBlogPosts } from "@/lib/blog";
 import { isProductIndexable, productCategoryOptions, productPath, products } from "@/lib/products";
 import { PUBLIC_EDITORIAL_TAG } from "@/lib/public-editorial";
@@ -109,7 +110,11 @@ export async function getSitemapBundle() {
 
 // Share the same public snapshot across the index and all sitemap shards.
 // Maintenance and Search Console submission still use the uncached bundle.
-const getPublicSitemapEntries = unstable_cache(collectSitemapEntries, [PUBLIC_SITEMAP_TAG], {
+// A code-published article bypasses the CMS invalidation hook.
+const editionRevision = crypto.createHash("sha256")
+  .update(JSON.stringify(industryEditions.map(({ slug, updatedAt }) => [slug, updatedAt])))
+  .digest("hex");
+const getPublicSitemapEntries = unstable_cache(collectSitemapEntries, [PUBLIC_SITEMAP_TAG, editionRevision], {
   revalidate: 7200,
   tags: [PUBLIC_SITEMAP_TAG],
 });
